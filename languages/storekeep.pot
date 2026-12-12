@@ -1,0 +1,466 @@
+# Copyright (C) 2026 Taskbuilder Team
+# This file is distributed under the GPLv3 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Storekeep – Task Board for WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/storekeep\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-04T12:23:38+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: make-pot.php\n"
+"X-Domain: storekeep\n"
+
+#. Plugin Name of the plugin
+msgid "Storekeep – Task Board for WooCommerce"
+msgstr ""
+
+#. Plugin URI of the plugin
+#. Author URI of the plugin
+msgid "https://taskbuilder.net"
+msgstr ""
+
+#. Description of the plugin
+msgid "A task board for your WooCommerce store. Tasks are created automatically for new orders, low and out-of-stock products, refunds and reviews, and assigned to your shop staff."
+msgstr ""
+
+#. Author of the plugin
+msgid "Taskbuilder Team"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:39 includes/class-storekeep-admin.php:371
+msgid "Task board"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:40
+msgid "Settings"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:82
+msgid "New task"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:83
+msgid "Edit task"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:84 includes/class-storekeep-admin.php:157 includes/class-storekeep-admin.php:225 includes/class-storekeep-admin.php:250 includes/class-storekeep-admin.php:405
+msgid "Unassigned"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:85
+msgid "No tasks here."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:86
+msgid "No tasks for this order yet."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:87 includes/class-storekeep-admin.php:138 includes/class-storekeep-admin.php:404
+msgid "Overdue"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:88
+msgid "Delete this task? This cannot be undone."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:89
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:90
+msgid "Mark as done"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:91
+msgid "Reopen"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:101
+msgid "You are not allowed to view this page."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:112
+msgid "Everything your shop team needs to do, in one place."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:116 includes/class-storekeep-admin.php:370
+msgid "Add task"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:120
+msgid "Storekeep sections"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:121
+msgid "Board"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:122
+msgid "Automations"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:137
+msgid "Open tasks"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:139
+msgid "Due today"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:140
+msgid "Done (14 days)"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:153 includes/class-storekeep-admin.php:223
+msgid "Assigned to"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:155
+msgid "Everyone"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:156
+msgid "My tasks"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:162
+msgid "Created by"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:164
+msgid "All types"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:169 includes/class-storekeep-admin.php:217 includes/class-storekeep-admin.php:302
+msgid "Priority"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:171
+msgid "All priorities"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:176
+msgid "Search tasks"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:177
+msgid "Search tasks…"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:188
+msgid "Drag a card to change its status. Done shows tasks finished in the last 14 days."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:201
+msgid "Close"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:206
+msgid "Title"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:208
+msgid "Details"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:211
+msgid "Status"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:230
+msgid "Due date"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:236
+msgid "Delete"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:238
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:239
+msgid "Save task"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:261
+msgid "When an order reaches one of the statuses below."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:262
+msgid "When a product drops to its low-stock level."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:263
+msgid "When a product sells out. Closes its low-stock task."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:264
+msgid "When an order is refunded, fully or partly."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:265
+msgid "When a customer reviews a product."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:276
+msgid "Settings saved."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:281
+msgid "Choose which store events create a task automatically, who gets it, and when it is due."
+msgstr ""
+
+#. translators: %s: event name
+#: includes/class-storekeep-admin.php:296
+#, php-format
+msgid "Create tasks for: %s"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:300
+msgid "Assign to"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:308
+msgid "Due in (days)"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:312
+msgid "Order statuses that create a task"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:318
+msgid "Only for reviews rated"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:321
+msgid "any stars"
+msgstr ""
+
+#. translators: %d: star rating
+#: includes/class-storekeep-admin.php:321
+#, php-format
+msgid "%d stars or fewer"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:331
+msgid "Finishing tasks"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:332
+msgid "Mark an order task as done when the order is completed"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:333
+msgid "Mark a stock task as done when the product is restocked"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:336
+msgid "Notifications"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:337
+msgid "Email people when a task is assigned to them"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:340
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:347
+msgid "You are not allowed to change these settings."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:403
+msgid "Assigned to me"
+msgstr ""
+
+#: includes/class-storekeep-admin.php:415
+msgid "Nothing assigned to you right now."
+msgstr ""
+
+#: includes/class-storekeep-admin.php:417
+msgid "Open task board"
+msgstr ""
+
+#: includes/class-storekeep-ajax.php:21
+msgid "You are not allowed to manage tasks."
+msgstr ""
+
+#: includes/class-storekeep-ajax.php:63
+msgid "Please give the task a title."
+msgstr ""
+
+#: includes/class-storekeep-ajax.php:68 includes/class-storekeep-ajax.php:78
+msgid "The task could not be saved."
+msgstr ""
+
+#: includes/class-storekeep-ajax.php:89
+msgid "The task could not be moved."
+msgstr ""
+
+#: includes/class-storekeep-ajax.php:99
+msgid "The task could not be deleted."
+msgstr ""
+
+#. translators: %s: shipping method
+#: includes/class-storekeep-automations.php:77
+#, php-format
+msgid "Shipping: %s"
+msgstr ""
+
+#. translators: %s: note from the customer
+#: includes/class-storekeep-automations.php:81
+#, php-format
+msgid "Customer note: %s"
+msgstr ""
+
+#. translators: 1: order number, 2: customer name
+#: includes/class-storekeep-automations.php:90
+#, php-format
+msgid "Fulfil order #%1$s for %2$s"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/class-storekeep-automations.php:92
+#, php-format
+msgid "Fulfil order #%s"
+msgstr ""
+
+#. translators: 1: product name, 2: stock left
+#: includes/class-storekeep-automations.php:106
+#, php-format
+msgid "Restock %1$s (%2$d left)"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-storekeep-automations.php:122
+#, php-format
+msgid "Out of stock: %s"
+msgstr ""
+
+#. translators: 1: amount, 2: order number
+#: includes/class-storekeep-automations.php:151
+#, php-format
+msgid "Check refund of %1$s on order #%2$s"
+msgstr ""
+
+#. translators: %s: refund reason
+#: includes/class-storekeep-automations.php:152
+#, php-format
+msgid "Reason: %s"
+msgstr ""
+
+#. translators: 1: product name, 2: star rating
+#: includes/class-storekeep-automations.php:176
+#, php-format
+msgid "Reply to review of %1$s (%2$d/5)"
+msgstr ""
+
+#. translators: %s: product name
+#: includes/class-storekeep-automations.php:178
+#, php-format
+msgid "Reply to review of %s"
+msgstr ""
+
+#. translators: %s: person's name
+#: includes/class-storekeep-notifications.php:29
+#, php-format
+msgid "Hi %s,"
+msgstr ""
+
+#: includes/class-storekeep-notifications.php:31
+msgid "A store task was assigned to you:"
+msgstr ""
+
+#. translators: %s: due date
+#: includes/class-storekeep-notifications.php:37
+#, php-format
+msgid "Due: %s"
+msgstr ""
+
+#. translators: %s: priority name
+#: includes/class-storekeep-notifications.php:40
+#, php-format
+msgid "Priority: %s"
+msgstr ""
+
+#: includes/class-storekeep-notifications.php:46
+msgid "Open your task board:"
+msgstr ""
+
+#. translators: 1: site name, 2: task title
+#: includes/class-storekeep-notifications.php:51
+#, php-format
+msgid "[%1$s] New task: %2$s"
+msgstr ""
+
+#: includes/class-storekeep-settings.php:17
+msgid "New order"
+msgstr ""
+
+#: includes/class-storekeep-settings.php:18
+msgid "Low stock"
+msgstr ""
+
+#: includes/class-storekeep-settings.php:19
+msgid "Out of stock"
+msgstr ""
+
+#: includes/class-storekeep-settings.php:20
+msgid "Refund"
+msgstr ""
+
+#: includes/class-storekeep-settings.php:21
+msgid "New review"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:14
+msgid "To do"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:15
+msgid "In progress"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:16
+msgid "Done"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:22
+msgid "Low"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:23
+msgid "Normal"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:24
+msgid "High"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:25
+msgid "Urgent"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:30
+msgid "Manual"
+msgstr ""
+
+#. translators: %s: order number
+#: includes/class-storekeep-tasks.php:281
+#, php-format
+msgid "Order #%s"
+msgstr ""
+
+#: includes/class-storekeep-tasks.php:287
+msgid "Review"
+msgstr ""
+
+#: storekeep.php:80
+msgid "Storekeep needs WooCommerce to be installed and active."
+msgstr ""
